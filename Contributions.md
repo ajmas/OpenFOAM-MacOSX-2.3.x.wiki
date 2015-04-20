@@ -1,0 +1,1 @@
+Contributions are detailed in the '[CONTRIBUTIONS](https://github.com/ajmas/OpenFOAM-2.3.x/blob/master/CONTRIBUTIONS)' file, in the source repository.
