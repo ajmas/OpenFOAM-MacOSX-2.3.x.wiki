@@ -32,6 +32,8 @@ https://github.com/ajmas/scripts-et-al/blob/master/per-project/OpenFOAM/bin/buil
 - Create a pull request citing the issue number in the subject line of the pull request and provide some detail on the changes.
 - The pull request will be reviewed and merged in as appropriate
 
+Note: if you feel the contribution is a platform independent break or fix, please report this in the main OpenFOAM  [issue reporting](http://www.openfoam.org/mantisbt) system, first checking it is not already reported.
+
 ## Links
 - OpenFOAM: http://www.openfoam.org
 - OpenFOAM Wiki: https://openfoamwiki.net/
