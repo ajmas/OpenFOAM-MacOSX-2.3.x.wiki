@@ -1,3 +1,4 @@
+# 
 ## Introduction
 
 This is the Mac fork of the OpenFOAM 2.3.x repository, focusing on MacOS X specific build of OpenFOAM. The intent is to keep this fork in sync, as much as possible, with the main Linux based version of OpenFOAM 2.3.x and any truly platform independent changes will be submitted back.
@@ -24,7 +25,7 @@ https://github.com/ajmas/scripts-et-al/blob/master/per-project/OpenFOAM/bin/buil
 
 ## Code Contribution
 
-- Create an issue report, first checking that one doesn't already exist
+- Create an [issue report](https://github.com/ajmas/OpenFOAM-2.3.x/issues), first checking that one doesn't already exist
 - Makes your changes in your fork
 - Make sure you have done a clean build and tested the changes
 - Create a pull request citing the issue number in the subject line of the pull request and provide some detail on the changes.
