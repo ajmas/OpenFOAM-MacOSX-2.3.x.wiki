@@ -35,4 +35,5 @@ https://github.com/ajmas/scripts-et-al/blob/master/per-project/OpenFOAM/bin/buil
 ## Links
 - OpenFOAM: http://www.openfoam.org
 - OpenFOAM Wiki: https://openfoamwiki.net/
+- Source install notes for Linux: http://www.openfoam.org/download/source.php
 - Where to discuss: http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/151927-openfoam-2-3-x-mac-github.html
